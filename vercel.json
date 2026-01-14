@@ -1,0 +1,11 @@
+{
+  "framework": "nextjs",
+  "settings": {
+    "enableCache": true
+  },
+  "functions": {
+    "app/**/*": {
+      "maxDuration": 60
+    }
+  }
+}
